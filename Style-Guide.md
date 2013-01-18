@@ -13,5 +13,8 @@ void SomeClass::someFunction(int pCounter){ ...
 ```
 
 ### Pointers
+Avoid the usage of NULL. Bjarne Stroustroup explained it briefly over [here][1]. The new C++ standard introduces a typesafe variant of NULL called nullptr. Use nullptr over NULL.
+
+[1]: http://www.stroustrup.com/bs_faq2.html#null
 
 ### Exceptions
