@@ -1,5 +1,8 @@
 This wiki page describes the (code) style guide for the ARA-SIM project. 
 
+### Indent
+We use 4 Spaces per level of indentation. 
+
 ### Variables
 Class members should begin with a lower m (for member) followed by an upper letter which states the purpose of the member, e.g.
 ```c++
