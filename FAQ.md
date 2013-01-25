@@ -11,7 +11,7 @@ Here the omnetpp.ini file resides in a simulations directory.
 
 You have to specify the ned file(s) using the '-n' option. Please note, that you have to give an absolute path, e.g.
 
-`./ara-sim simulations/omnetpp.ini -n /path/to/project/dir/simulations/example.ned`
+`./ara-sim ../simulations/omnetpp.ini -n /path/to/project/dir/simulations/example.ned`
 
 or a relative path, e.g.:
 
