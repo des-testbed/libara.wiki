@@ -16,8 +16,8 @@ We use 4 Spaces per level of indentation.
 </tr>
 <tr>
     <td><b>Methods</td>
-    <td><b>TODO</b></td>
-    <td></td>
+    <td>Method names should always start with a verb and have the rest of the name in mixed case with the first letter in lower case.</td>
+    <td>run<br>updatePheromoneValues</td>
 </tr>
 <tr>
     <td><b>Variables</td>
@@ -26,8 +26,8 @@ We use 4 Spaces per level of indentation.
 </tr>
 <tr>
     <td><b>Constants</td>
-    <td><b>TODO</b></td>
-    <td></td>
+    <td>The names of (class) constants should be all uppercase with words separated by underscores ("_").</td>
+    <td>MAGIC_NUMBER = 1<br>USE_SPECIAL_MODE=false</td>
 </tr>
 </table>
 
