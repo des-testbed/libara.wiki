@@ -3,17 +3,33 @@ This wiki page describes the (code) style guide for the ARA-SIM project.
 ### Indent
 We use 4 Spaces per level of indentation. 
 
-### Variables
-Class members should begin with a lower m (for member) followed by an upper letter which states the purpose of the member, e.g.
-```c++
-int mCounter;
-```
+### Naming Conventions
 
-Parameters of functions should begin with a lower p (for parameter) followed by an upper letter which states the purpose of the parameter, e.g.
-
-```c++
-void SomeClass::someFunction(int pCounter){ ...
-```
+<table>
+<th>Type</th>
+<th>Rules for Naming</th>
+<th>Examles</th>
+<tr>
+    <td><b>Classes<br>Interfaces</b></td>
+    <td>Class names should always be nouns in mixed case with the first letter of each word capitalized. Try to keep the names as descriptive as possible. Pure virtual interface classes shall <b>not</b> include the word interface or be prepended with an <code>I</code>. Abstract classes on the other hand can contain the word <code>Abstract</code> at the beginning if it seems reasonable.</td>
+    <td>RoutingTable<br>AbstratARAClient</td>
+</tr>
+<tr>
+    <td><b>Methods</td>
+    <td><b>TODO</b></td>
+    <td></td>
+</tr>
+<tr>
+    <td><b>Variables</td>
+    <td>All non static variables shall begin with a lower case letter and have the rest of the name in mixed case. Try to keep the names as meaningful as possible. All variable names should be enough to understand what this variable stands for. Long variable names are absolutely allowed to reach this goal. One-character variable names should be avoided except for temporary "throwaway" variables. Common names for temporary variables are i, j, k, m, and n</td>
+    <td>timeInSeconds<br>destination<br>evaporationFactor<br>i</td>
+</tr>
+<tr>
+    <td><b>Constants</td>
+    <td><b>TODO</b></td>
+    <td></td>
+</tr>
+</table>
 
 ### Pointers
 Avoid the usage of NULL. Bjarne Stroustroup explained it briefly over [here][1]. The new C++ standard introduces a typesafe variant of NULL called nullptr. Use nullptr over NULL.
