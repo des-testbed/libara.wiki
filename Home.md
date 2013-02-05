@@ -1,6 +1,8 @@
 Welcome to the Ara-Sim wiki!
 
 ### Pages
-* [[Repository]]
+
 * [[FAQ]] - Frequently Asked Questions
+* [[Pheromone Evaporation in ARA-SIM]]
+* [[Repository]]
 * [[Style Guide]]
