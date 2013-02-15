@@ -1,4 +1,4 @@
-This wiki page describes the (code) style guide for the ARA-SIM project. 
+This wiki page describes the (code) style guide for the ARA-SIM project. The [Google Style Guide][2] for C++ might be a good starting point ...
 
 ### Indent
 We use 4 Spaces per level of indentation. 
@@ -37,3 +37,5 @@ Avoid the usage of NULL. Bjarne Stroustroup explained it briefly over [here][1].
 [1]: http://www.stroustrup.com/bs_faq2.html#null
 
 ### Exceptions
+
+[2]: http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
