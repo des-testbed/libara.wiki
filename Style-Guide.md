@@ -1,9 +1,9 @@
 This wiki page describes the (code) style guide for the ARA-SIM project. The [Google Style Guide][2] for C++ might be a good starting point ...
 
-### Indent
+## Indent
 We use 4 Spaces per level of indentation. 
 
-### Naming Conventions
+## Naming Conventions
 
 <table>
 <th>Type</th>
@@ -31,11 +31,47 @@ We use 4 Spaces per level of indentation.
 </tr>
 </table>
 
-### Pointers
+
+## Statements
+
+### Simple Statements
+Each line should contain at most one statement.
+
+### Conditional Statements
+The if-else class of statements should have the following form:
+
+```c++
+if (condition) {
+    statements;
+}
+
+if (condition) {
+    statements;
+} else {
+    statements;
+}
+
+if (condition) {
+    statements;
+} else if (condition) {
+    statements;
+} else {
+    statements;
+}
+```
+
+Note: if statements always use braces, `{}`. Do not use the following error-prone form:
+
+```c++
+if (condition) //AVOID! THIS OMITS THE BRACES {}!
+    statement;
+```
+
+## Pointers
 Avoid the usage of NULL. Bjarne Stroustroup explained it briefly over [here][1]. The new C++ standard introduces a typesafe variant of NULL called nullptr. Use nullptr over NULL.
 
 [1]: http://www.stroustrup.com/bs_faq2.html#null
 
-### Exceptions
+## Exceptions
 
 [2]: http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
