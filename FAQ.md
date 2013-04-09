@@ -1,20 +1,10 @@
 ## Simulations
-**If I'm trying to execute the ara-sim binary I get a 'omnetpp.ini' file not found error. What am I doing wrong?**
+**How do I execute a simulation?**
 
-You have to pass the omnetpp.ini file along the ara-ini file, e.g.
+We provide a shell script in the simulation directory you can execute it from the root of the project directory , e.g.
 
-`./ara-sim simulations/omnetpp.ini`
+`./simulations/run.sh`
 
-Here the omnetpp.ini file resides in a simulations directory.
+**How do I add my own simulation scenario?**
 
-**If I'm trying to execute the ara-sim binary I get a 'line 1: line must be in the form key=value' error. What am I doing wrong?**
-
-You have to specify the ned file(s) using the '-n' option. Please note, that you have to give an absolute path, e.g.
-
-`./ara-sim ../simulations/omnetpp.ini -n /path/to/project/dir/simulations/example.ned`
-
-or a relative path, e.g.:
-
-`./src/ara-sim simulations/omnetpp.ini -n simulations/example.ned`
-
-However, '..' does not work as a path specifier.
+You should add your NED file to the simulations/ directory and add the required parameter settings in the omnetpp.ini file which resides also in the simulations/ directory. The already existing NED files for different scenarios, e.g. 'manetTest.ned' might be a good starting point how such a simulation looks alike.
