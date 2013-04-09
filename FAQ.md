@@ -1,9 +1,15 @@
 ## Simulations
-**How do I execute a simulation?**
+**How do I run a simulation?**
 
 We provide a shell script in the simulation directory you can execute it from the root of the project directory , e.g.
 
 `./simulations/run.sh`
+
+**How do I debug a simulation?**
+
+We provide a shell script which uses nemiver as a debug frontend, you can call it from the simulations directory, e.g.
+
+`./nemiver.sh`
 
 **How do I add my own simulation scenario?**
 
