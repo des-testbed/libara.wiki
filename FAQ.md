@@ -1,4 +1,7 @@
 ## Installation
+**If I try to compile the code I receive the '/bin/sh: 1: opp_makemake: not found; make[1]:  *** [makefiles] Error 127' error. What does it mean?**
+
+It is most likely that you either haven't installed OMNeT++ or the 'opp_makemake' command is not in your path. You should check the PATH variable of your shell environment.
 
 ## Development
 
