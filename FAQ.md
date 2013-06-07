@@ -13,13 +13,16 @@ You have to install the corresponding packages for your distribution. For [ArchL
 
 We provide a shell script in the simulation directory you can execute it from the root of the project directory , e.g.
 
-`./simulations/run.sh`
+`./simulations/run.sh <experiment> <number of runs>`
+
+If you don't provide the number of runs, the graphical frontend of OMNeT++ is started.
+
 
 **How do I debug a simulation?**
 
-We provide a shell script which uses nemiver as a debug frontend, you can call it from the simulations directory, e.g.
+There is a command line option for the run script which allows to run nemiver as a debug frontend, you can call it from the simulations directory, e.g.
 
-`./nemiver.sh`
+`./simulations/run.sh <scenario> --debug`
 
 **How do I add my own simulation scenario?**
 
