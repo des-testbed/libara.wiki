@@ -4,6 +4,9 @@
 It is most likely that you either haven't installed OMNeT++ or the 'opp_makemake' command is not in your path. You should check the PATH variable of your shell environment.
 
 ## Development
+**How do I setup libdessert for testbed development?**
+
+You have to install the corresponding packages for your distribution. For [ArchLinux](https://www.archlinux.org) this is [libcli](https://aur.archlinux.org/packages/libcli/), [uthash](https://aur.archlinux.org/packages/uthash/) and [libdessert](https://aur.archlinux.org/packages/libdessert/). If you have installed the libraries you should check if the libraries have been installed in /usr/local/lib and if that is the case you have to create the corresponding symbolic links to /usr/lib
 
 ## Simulations
 **How do I run a simulation?**
