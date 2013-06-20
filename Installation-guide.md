@@ -1,6 +1,9 @@
 This page provides a rough installation guide for installing OMNeT++ and libara on Linux based systems. It also assumes that you have a fair understanding of the linux command line.
 
-## OMNeT++
+## Requirements
+
+## Software
+### OMNeT++
 Download the latest version of OMNeT++.
 ```bash
 [frey@pandora ~]$ curl -L -O http://www.omnetpp.org/omnetpp/doc_download/2247-omnet-43-source--ide-tgz
@@ -23,4 +26,22 @@ If you prefer a headless build, start the configure script with the following op
 [frey@pandora ~]$ NO_TCL=1 ./configure ; make
 ```
 
-## libara
+### libara
+Clone the repository
+```bash
+[frey@pandora ~]$ git clone git://github.com/des-testbed/Ara-Sim.git
+```
+and build the sources and simulation via 
+```bash
+[frey@pandora ~]$ make all
+```
+If you have build a headless version of OMNeT++ you should also build a headless version of libara
+```bash
+[frey@pandora ~]$ make HEADLESS=TRUE
+```
+If you don't it is very likely that you get the following linker error
+```bash
+ld: cannot find -lopptkenvd
+collect2: error: ld returned 1 exit status
+make: *** [out/g++-debug/omnetpp/ara-sim] Error 1
+```
