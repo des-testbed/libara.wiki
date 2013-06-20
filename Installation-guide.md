@@ -1,3 +1,4 @@
+This page provides a rough installation guide for installing OMNeT++ and libara on Linux based systems. It also assumes that you have a fair understanding of the linux command line.
 
 ## OMNeT++
 Download the latest version of OMNeT++.
