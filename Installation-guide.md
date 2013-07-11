@@ -26,6 +26,9 @@ If you prefer a headless build, start the configure script with the following op
 [frey@pandora ~]$ NO_TCL=1 ./configure ; make
 ```
 
+### libdessert
+You have to obtain the source code from the (official website](http://www.des-testbed.net/system/files/des-sert/libdessert-1.07.tar.gz), fetch it from the [github repository](https://github.com/des-testbed/libdessert) or try to find a package for your linux distribution. Please note, that the libdessert version shipped in Debian and Ubuntu is outdated and is '''not''' working with libara.
+
 ### libara
 Clone the repository
 ```bash
