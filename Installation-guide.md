@@ -27,7 +27,20 @@ If you prefer a headless build, start the configure script with the following op
 ```
 
 ### libdessert
-You have to obtain the source code from the (official website](http://www.des-testbed.net/system/files/des-sert/libdessert-1.07.tar.gz), fetch it from the [github repository](https://github.com/des-testbed/libdessert) or try to find a package for your linux distribution. Please note, that the libdessert version shipped in Debian and Ubuntu is outdated and is '''not''' working with libara.
+You have to obtain the source code from the [official website](http://www.des-testbed.net/system/files/des-sert/libdessert-1.07.tar.gz), fetch it from the [github repository](https://github.com/des-testbed/libdessert) or try to find a package for your linux distribution. Please note, that the libdessert version shipped in Debian and Ubuntu is outdated and is '''not''' working with libara.
+
+For ArchLinux there is a [AUR package](https://aur.archlinux.org/packages/libdessert/). Download 
+``` bash
+[frey@pandora ~]$ curl -O https://aur.archlinux.org/packages/li/libdessert/libdessert.tar.gz
+```
+and extract it
+``` bash
+[frey@pandora ~]$ tar xzf libdessert.tar.gz ; cd libdessert
+```
+Build the package using the following command
+``` bash
+[frey@pandora libdessert]$ makepkg -s
+```
 
 ### libara
 Clone the repository
