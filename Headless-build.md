@@ -1,5 +1,8 @@
 If you want to build libARA and run the OMNeT++ simulations in a headless environment (e.g. over ssh) you need to take care of some additional things.
 
+If you do need OMNeT++ simulations
+----------------------------------
+
 At first you can build OMNeT++ on such a machine using
 ```
 NO_TCL=1 ./configure ; make
@@ -26,4 +29,12 @@ After you did all of this you can build libARA and OMNeTARA via
 
 ```
 make HEADLESS=TRUE
+```
+
+If you only need libARA code
+----------------------------
+
+This one is easy. Just build libARA via
+```
+make NO_OMNET=TRUE
 ```
