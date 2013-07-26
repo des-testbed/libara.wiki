@@ -51,6 +51,22 @@ and build the sources and simulation via
 ```bash
 [frey@pandora ~]$ make all
 ```
+When you want to build libARA, you can decide if you want to use another compiler than clang.
+Our main compiler is still clang but setting ``CXX = gcc`` in the [Makefile](https://github.com/des-testbed/Ara-Sim/blob/master/Makefile) should also work.
+
+You may have trouble if your GNUmake version is too old (< GNU Make 3.82) you also need to add ``$(INETMANET_FOLDERS_INCLUDE)`` to the Makefile target ``$(OUTPUT_DIR)/%.o: %.cpp``
+The whole [target](https://github.com/des-testbed/Ara-Sim/blob/master/Makefile#L304) should then look like this:
+
+```Make
+#
+# Builds most of the cpp files (omnetARA & omnetARATest cpps are handled above)
+#
+$(OUTPUT_DIR)/%.o: %.cpp
+        @$(MKPATH) $(dir $@)
+        @echo "Compiling $<";
+        @$(CXX) $(CFLAGS) $(INCLUDE_PATH) $(ADDITIONAL_INCLUDES) $(INETMANET_FOLDERS_INCLUDE) -c $< -o $@
+        @$(CXX) $(CFLAGS) $(INCLUDE_PATH) $(ADDITIONAL_INCLUDES) $(INETMANET_FOLDERS_INCLUDE) -MM -MT $@ $< > $(OUTPUT_DIR)/$*.d;
+```
 If you have build a headless version of OMNeT++ you should also build a headless version of libara
 ```bash
 [frey@pandora ~]$ make HEADLESS=TRUE
@@ -60,4 +76,8 @@ If you don't it is very likely that you get the following linker error
 ld: cannot find -lopptkenvd
 collect2: error: ld returned 1 exit status
 make: *** [out/g++-debug/omnetpp/ara-sim] Error 1
+```
+If you only need libARA code, just build libARA via
+```
+make NO_OMNET=TRUE
 ```
