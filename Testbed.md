@@ -4,6 +4,9 @@ There are three test routers available in the DES testbed:
 * t9-207
 * t9-213
 
+## Setup
+
+## Running ARA
 You can start the daemon with the following shell script
 ```bash
 t9-203:/home/user/ara-sim/testbed# ./des-ara.init start
