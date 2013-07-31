@@ -4,9 +4,13 @@ There are three test routers available in the DES testbed:
 * t9-207
 * t9-213
 
-## Setup
+### Setup
+You should always check the WiFi settings. We provide meaningful settings via the ifup script. By default, the daemon tries to use wlan0. Setup the interface accordingly via:
+```bash
+t9-203# ifup wlan0
+```
 
-## Running ARA
+### Running ARA
 You can start the daemon with the following shell script
 ```bash
 t9-203:/home/user/ara-sim/testbed# ./des-ara.init start
