@@ -27,3 +27,7 @@ There is a command line option for the run script which allows to run nemiver as
 **How do I add my own simulation scenario?**
 
 You should add your NED file to the simulations/ directory and add the required parameter settings in the omnetpp.ini file which resides also in the simulations/ directory. The already existing NED files for different scenarios, e.g. 'manetTest.ned' might be a good starting point how such a simulation scenario could look alike.
+
+**How do I enable mobile traces?**
+
+You have to set in your standard.ini (global) or omnetpp.ini the ``**.ara.activateMobileTrace``parameter to true.
