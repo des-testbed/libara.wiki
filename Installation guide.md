@@ -10,7 +10,7 @@ Download the latest version of OMNeT++.
 ```
 rename the package
 ```bash
-[frey@pandora ~]$ mv 2247-omnet-43-source--ide-tgz omnet-43-source--ide.tgz
+[frey@pandora ~]$ mv 2282-omnet-45-source--ide-tgz omnet-45-source--ide.tgz
 ```
 and extract the content
 ```bash
