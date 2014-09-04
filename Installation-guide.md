@@ -6,7 +6,7 @@ This page provides a rough installation guide for installing OMNeT++ and libara 
 ### OMNeT++
 Download the latest version of OMNeT++.
 ```bash
-[frey@pandora ~]$ curl -L -O http://www.omnetpp.org/omnetpp/doc_download/2247-omnet-43-source--ide-tgz
+[frey@pandora ~]$ curl -L -O http://www.omnetpp.org/omnetpp/doc_download/2282-omnet-45-source--ide-tgz
 ```
 rename the package
 ```bash
