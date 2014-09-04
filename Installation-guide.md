@@ -14,11 +14,11 @@ rename the package
 ```
 and extract the content
 ```bash
-[frey@pandora ~]$ tar xzf omnet-43-source--ide.tgz 
+[frey@pandora ~]$ tar xzf omnet-45-source--ide.tgz 
 ```
 and build it
 ```bash
-[frey@pandora ~]$ mv omnetpp-4.3/ ~/Software/.
+[frey@pandora ~]$ mv omnetpp-4.5/ ~/Software/.
 [frey@pandora ~]$ ./configure ; make
 ```
 If you prefer a headless build, start the configure script with the following option
