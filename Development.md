@@ -16,5 +16,6 @@ michael@prefect:~$ gdb
 ## Address Sanitizer
 So far, we haven't introduced it into the build process, but it is possible to use the address sanitizer for libARA, e.g.
 ```bash
-michael@prefect:~$ LINKFLAGS="-lasan" CFLAGS="-O1 -fsanitize=address -fno-omit-frame-pointer -fno-optimize-sibling-calls" make testbedARA
+michael@prefect:~$ LINKFLAGS="-lasan" CFLAGS="-O1 -fsanitize=address 
+-fno-omit-frame-pointer -fno-optimize-sibling-calls" make testbedARA
 ```
