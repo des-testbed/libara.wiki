@@ -25,6 +25,15 @@ If you prefer a headless build, start the configure script with the following op
 ```bash
 [frey@pandora ~]$ NO_TCL=1 ./configure ; make
 ```
+You should also add the location of the *.so file to the LD_LIBRARY_PATH environment variable. For example by setting it in your bashrc
+```bash
+[frey@pandora ~]$ vim .bashrc
+```
+and
+```bash
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/Software/omnetpp-4.5/lib
+```
+Replace ``$HOME/Software/omnetpp-4.5/lib`` with the location of your OMNeT++ 4.5 lib directory.
 
 ### libdessert
 You have to obtain the source code from the [official website](http://www.des-testbed.net/system/files/des-sert/libdessert-1.07.tar.gz), fetch it from the [github repository](https://github.com/des-testbed/libdessert) or try to find a package for your linux distribution. Please note, that the libdessert version shipped in Debian and Ubuntu is outdated and is '''not''' working with libara.
