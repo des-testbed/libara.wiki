@@ -3,6 +3,16 @@
 
 It is most likely that you either haven't installed OMNeT++ or the 'opp_makemake' command is not in your path. You should check the PATH variable of your shell environment.
 
+**If I try to compile the code I receive an 'TrafficPacket_m.h file not found' error. What does it mean?**
+
+You are using an old version of gnu make (<= 3.81). You have to update gnu make to an higher version >= 3.82 or generate the files by hand by executing (in the coressponding directory).
+
+```
+$ opp_msgc TrafficPacket.msg
+```
+The ``opp_msgc`` command is executed as a ``.SECONDARY`` target in the libara makefile. Unfortunately, there seems to be an issue with old make versions resulting in file not found errors since ``opp_msgc`` not invoked.
+This issue is also documented in the bug tracker ([#124](https://github.com/des-testbed/libara/issues/124))
+
 ## Development
 **How do I setup libdessert for testbed development?**
 
